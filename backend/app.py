@@ -11,6 +11,8 @@ import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 import threading
+from huggingface_hub import InferenceClient
+import re
 
 app = Flask(__name__)
 
@@ -20,6 +22,9 @@ app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///todos.db'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['JWT_SECRET_KEY'] = 'jwt-secret-key-change-this-in-production'
 app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(hours=24)
+
+MODEL_ID = "meta-llama/Llama-3.3-70B-Instruct"
+client = InferenceClient(provider="cerebras", api_key='XXX')
 
 # Email Configuration
 try:
@@ -272,6 +277,19 @@ def get_todos():
     todos = Todo.query.filter_by(user_id=current_user_id).order_by(Todo.created_at.desc()).all()
     return jsonify([todo.to_dict() for todo in todos]), 200
 
+def generate_description(title: str) -> str:
+    """Generate a how-to description based on the todo title."""
+    prompt = f"Give only the bullet steps for: {title.strip('.')}. No extra text."
+    try:
+        completion = client.chat.completions.create(
+            model=MODEL_ID,
+            messages=[{"role": "user", "content": prompt}]
+        )
+        raw = completion.choices[0].message.content
+        return raw
+    except Exception as e:
+        return "Description generation failed."
+    
 @app.route('/api/todos', methods=['POST'])
 @jwt_required()
 def create_todo():
@@ -280,13 +298,16 @@ def create_todo():
     
     if not data or not data.get('title'):
         return jsonify({'error': 'Title is required'}), 400
-    
+
+    # Auto-generate description
+    description = generate_description(data['title']+data['description'])
+
     new_todo = Todo(
         title=data['title'],
-        description=data.get('description', ''),
+        description=description,
         user_id=current_user_id
     )
-    
+
     try:
         db.session.add(new_todo)
         db.session.commit()
