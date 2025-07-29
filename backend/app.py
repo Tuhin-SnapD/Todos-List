@@ -24,7 +24,7 @@ app.config['JWT_SECRET_KEY'] = 'jwt-secret-key-change-this-in-production'
 app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(hours=24)
 
 MODEL_ID = "meta-llama/Llama-3.3-70B-Instruct"
-client = InferenceClient(provider="cerebras", api_key='XXX')
+client = InferenceClient(provider="cerebras", api_key='xxx')
 
 # Email Configuration
 try:
@@ -279,7 +279,7 @@ def get_todos():
 
 def generate_description(title: str) -> str:
     """Generate a how-to description based on the todo title."""
-    prompt = f"Give only the bullet steps for: {title.strip('.')}. No extra text."
+    prompt = f"A catchy joke on: {title.strip('.')}."
     try:
         completion = client.chat.completions.create(
             model=MODEL_ID,

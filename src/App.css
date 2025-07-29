@@ -635,3 +635,1130 @@ footer.bg-dark {
 .welcome-actions .btn {
   min-width: 150px;
 }
+
+.navbar-dark-mode {
+  background-color: #212529; /* Bootstrap dark */
+  color: white;
+}
+
+.navbar-dark-mode .nav-link,
+.navbar-dark-mode .navbar-brand,
+.navbar-dark-mode .nav-link.active,
+.navbar-dark-mode .nav-item span,
+.navbar-dark-mode .btn {
+  color: white !important;
+}
+
+.navbar-dark-mode .btn-outline-danger {
+  border-color: white;
+  color: white;
+}
+
+.navbar-light-mode {
+  background-color: #f8f9fa; /* Bootstrap light */
+  color: black;
+}
+
+.navbar-light-mode .nav-link,
+.navbar-light-mode .navbar-brand,
+.navbar-light-mode .nav-link.active,
+.navbar-light-mode .nav-item span {
+  color: black !important;
+}
+/* Light Mode Styles */
+.navbar-light-mode {
+  background-color: #f8f9fa;
+  color: black;
+}
+
+.navbar-light-mode .nav-link,
+.navbar-light-mode .navbar-brand,
+.navbar-light-mode .nav-item span {
+  color: black !important;
+}
+
+/* Selected (active) link gets gray text in light mode */
+.navbar-light-mode .nav-link.active {
+  color: #6c757d !important; /* Bootstrap's text-muted gray */
+}
+
+/* Dark Mode Styles */
+.navbar-dark-mode {
+  background-color: #212529;
+  color: white;
+}
+
+.navbar-dark-mode .nav-link,
+.navbar-dark-mode .navbar-brand,
+.navbar-dark-mode .nav-link.active,
+.navbar-dark-mode .nav-item span {
+  color: white !important;
+}
+
+.navbar-dark-mode .btn-outline-danger {
+  border-color: white;
+  color: white;
+}
+/* Welcome Text Styling */
+.nav-welcome {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  display: inline-block;
+}
+
+/* Light Mode: black text */
+.navbar-light-mode .nav-welcome {
+  color: black !important;
+}
+
+/* Dark Mode: white text */
+.navbar-dark-mode .nav-welcome {
+  color: white !important;
+}
+.nav-welcome {
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0; /* ensures no weird offset */
+}
+
+/* Light mode */
+.navbar-light-mode .nav-welcome {
+  color: black !important;
+}
+
+/* Dark mode */
+.navbar-dark-mode .nav-welcome {
+  color: white !important;
+}
+/* Base styling for logout button */
+.logout-btn {
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.375rem;
+}
+
+/* Light mode: outline red button */
+.logout-btn.light {
+  color: #dc3545;
+  background-color: transparent;
+  border: 1px solid #dc3545;
+}
+
+.logout-btn.light:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Dark mode: solid red button */
+.logout-btn.dark {
+  color: white;
+  background-color: #dc3545;
+  border: none;
+}
+
+.logout-btn.dark:hover {
+  background-color: #bb2d3b; /* Slightly darker red */
+  color: white;
+}
+.logout-btn {
+  font-size: 0.875rem;         /* Slightly smaller font */
+  font-weight: 500;
+  line-height: 1.2;
+  border-radius: 0.3rem;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Light Mode */
+.logout-btn.light {
+  color: #dc3545;
+  background-color: transparent;
+  border: 1px solid #dc3545;
+}
+
+.logout-btn.light:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Dark Mode */
+.logout-btn.dark {
+  color: white;
+  background-color: #dc3545;
+  border: none;
+}
+
+.logout-btn.dark:hover {
+  background-color: #bb2d3b;
+  color: white;
+}
+.logout-btn {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.25rem 0.6rem;
+  line-height: 1.2;
+  border-radius: 0.3rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Light Mode */
+.logout-btn.light {
+  color: #dc3545;
+  background-color: transparent;
+  border: 1px solid #dc3545;
+}
+
+.logout-btn.light:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Dark Mode */
+.logout-btn.dark {
+  color: white;
+  background-color: #dc3545;
+  border: none;
+}
+
+.logout-btn.dark:hover {
+  background-color: #bb2d3b;
+}
+.navbar-light-mode .navbar-toggler {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.navbar-light-mode .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='black' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-dark-mode .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Active nav links in dark mode - no ugly blue */
+.navbar-dark-mode .nav-link.active {
+  color: #f8f9fa !important;  /* or #ffffff */
+  font-weight: 500;
+}
+
+/* Shared styling */
+.login-btn,
+.logout-btn {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.25rem 0.6rem;
+  line-height: 1.2;
+  border-radius: 0.3rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* Light Mode: outline button */
+.login-btn.light,
+.logout-btn.light {
+  color: #dc3545;
+  background-color: transparent;
+  border: 1px solid #dc3545;
+}
+
+.login-btn.light:hover,
+.logout-btn.light:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Dark Mode: solid red button */
+.login-btn.dark,
+.logout-btn.dark {
+  color: white;
+  background-color: #dc3545;
+  border: none;
+}
+
+.login-btn.dark:hover,
+.logout-btn.dark:hover {
+  background-color: #bb2d3b;
+}
+
+/* Shared styling */
+.auth-btn {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.25rem 0.6rem;
+  line-height: 1.2;
+  border-radius: 0.3rem;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* Light Mode: outline primary button */
+.auth-btn.light {
+  color: #0d6efd;
+  background-color: transparent;
+  border: 1px solid #0d6efd;
+}
+
+.auth-btn.light:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Dark Mode: minimal filled button */
+.auth-btn.dark {
+  color: white;
+  background-color: #495057;
+  border: none;
+}
+
+.auth-btn.dark:hover {
+  background-color: #6c757d;
+  color: white;
+}
+/* Minimal and modern login/register button */
+.login-btn {
+  background-color: transparent;
+  border: 1.5px solid #555; /* Darker border for visibility */
+  color: #333;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+  background-color: #f0f0f0;
+  color: #000;
+  border-color: #000;
+}
+
+/* Dark mode support */
+.login-btn.dark {
+  border-color: #ccc;
+  color: #f5f5f5;
+}
+
+.login-btn.dark:hover {
+  background-color: #222;
+  color: #fff;
+  border-color: #fff;
+}
+
+.login-btn {
+  background-color: transparent;
+  color: #333;
+  border: 1px solid #888;
+  padding: 0.4rem 1rem;
+  border-radius: 0.5rem;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #eee;
+  color: #000;
+}
+
+.login-btn.dark {
+  color: #f0f0f0;
+  border-color: #ccc;
+}
+
+.login-btn.dark:hover {
+  background-color: #222;
+  color: white;
+}
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background);
+  padding: 2rem;
+}
+
+.login-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.login-header h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.login-header p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.login-error {
+  color: red;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.login-btn:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.login-divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.login-divider span {
+  background: white;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.login-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #ccc;
+  z-index: 0;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: white;
+  color: #444;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.login-footer {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.login-footer a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+/* Centering the login container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background, #f0f2f5);
+  padding: 2rem;
+}
+
+/* Fade-in + scale animation for card */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.login-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  animation: fadeInScale 0.6s ease forwards;
+  transform-origin: center;
+}
+
+/* === Shared Container and Card === */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background, #f0f2f5);
+  padding: 2rem;
+}
+
+/* Animation */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.auth-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  animation: fadeInScale 0.6s ease forwards;
+  transform-origin: center;
+}
+
+/* === Header === */
+.auth-header h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.auth-header p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+/* === Form Elements === */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+/* === Error Alert === */
+.alert {
+  padding: 0.75rem;
+  background-color: #f8d7da;
+  color: #842029;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+/* === Buttons === */
+.btn {
+  display: inline-block;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.btn-primary:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #007bff;
+  text-decoration: underline;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* === Footer === */
+.auth-footer {
+  margin-top: 1rem;
+  text-align: center;
+}
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: var(--bg-color, #f8f9fa);
+  animation: fadeIn 0.6s ease;
+}
+
+.auth-card {
+  background: var(--card-bg, #fff);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: scale(1.01);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.auth-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.auth-header p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.auth-footer a,
+.auth-footer button {
+  font-size: 0.9rem;
+  color: #007bff;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+}
+
+.btn-block {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.alert {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+.alert-danger {
+  background-color: #ffe0e0;
+  color: #d9534f;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Base Button */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Primary button (e.g., Login/Register submit) */
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+}
+
+/* Google button */
+.btn-google {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn-google:hover {
+  background-color: #f5f5f5;
+}
+
+/* Full width */
+.btn-block {
+  width: 100%;
+}
+/* ... existing CSS ... */
+
+.login-btn:hover,
+.google-btn:hover {  /* Add this line */
+  background-color: #f0f0f0;
+  color: #000;
+  border-color: #000;
+}
+
+/* Dark mode support */
+.login-btn.dark,
+.google-btn.dark { /* Add this line */
+  border-color: #ccc;
+  color: #f5f5f5;
+}
+
+.login-btn.dark:hover,
+.google-btn.dark:hover { /* Add this line */
+  background-color: #222;
+  color: #fff;
+  border-color: #fff;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Welcome Screen Buttons - Enforce Equal Sizes */
+.welcome-actions .login-btn,
+.welcome-actions .google-btn {
+  min-width: 120px; /* Adjust as needed */
+  padding: 0.5rem 1rem; /* Adjust as needed */
+  text-align: center;
+}
+
+/* Dark Mode: Welcome Screen Text */
+.dark-mode .welcome-screen h3,
+.dark-mode .welcome-screen p {
+  color: #f1f1f1; /* Adjust text color for dark mode */
+}
+
+/* Dark Mode: Welcome Screen Buttons */
+.dark-mode .welcome-actions .login-btn {
+  color: #fff;
+  background-color: #dc3545; /* Dark mode sign-in button color */
+  border-color: #bb2d3b;
+}
+
+.dark-mode .welcome-actions .login-btn:hover {
+  background-color: #bb2d3b;
+  border-color: #962431;
+}
+
+.dark-mode .welcome-actions .google-btn {
+  color: #333; /* Or another suitable color */
+  background-color: #eee; /* Dark mode google button background */
+  border-color: #ccc;
+}
+
+.dark-mode .welcome-actions .google-btn:hover {
+  background-color: #ddd;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Welcome Screen Buttons - Enforce Equal Sizes */
+.welcome-actions .login-btn,
+.welcome-actions .google-btn {
+  min-width: 120px; /* Adjust as needed */
+  padding: 0.5rem 1rem; /* Adjust as needed */
+  text-align: center;
+}
+
+/* Dark Mode: Welcome Screen Text */
+.dark-mode .welcome-screen h3,
+.dark-mode .welcome-screen p {
+  color: #f1f1f1; /* Adjust text color for dark mode */
+}
+
+/* Dark Mode: Welcome Screen Buttons */
+.dark-mode .welcome-actions .login-btn {
+  color: #fff;
+  background-color: #707070; /* Dark mode sign-in button color */
+  border-color: #4d4c4c;
+}
+/* ... existing CSS ... */
+
+/* Dark Mode: Login Component */
+.dark-mode .login-container,
+.dark-mode .login-card {
+  background-color: #232323 !important; /* Dark background color */
+  color: #f1f1f1 !important; /* Light text color */
+}
+
+.dark-mode .login-header h2,
+.dark-mode .login-header p,
+.dark-mode .form-group label,
+.dark-mode .login-footer p {
+  color: #f1f1f1 !important; /* Light text color for headers, labels, and footer text */
+}
+
+.dark-mode .form-group input {
+  background-color: #333 !important; /* Dark input background color */
+  color: #f1f1f1 !important; /* Light input text color */
+  border-color: #444 !important; /* Dark input border color */
+}
+
+.dark-mode .login-btn {
+    color: #fff;
+    background-color: #dc3545; /* Dark mode sign-in button color */
+    border-color: #bb2d3b;
+}
+
+.dark-mode .login-btn:hover {
+    background-color: #bb2d3b;
+    border-color: #962431;
+}
+
+.dark-mode .google-btn {
+    color: #333; /* Or another suitable color */
+    background-color: #eee; /* Dark mode google button background */
+    border-color: #ccc;
+}
+
+.dark-mode .google-btn:hover {
+    background-color: #ddd;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Dark Mode: Card Background */
+.dark-mode .login-card {
+  background-color: #333 !important; /* or #444, experiment for best contrast */
+  color: #f1f1f1 !important;
+  border: 1px solid #555 !important; /* Optional: Add a border for better definition */
+}
+
+/* Dark Mode: Divider Text */
+.dark-mode .login-divider span {
+  background-color: #333; /* Match card background */
+  color: #999; /* Adjust for better visibility */
+}
+
+/* Dark Mode: Sign In Button */
+.dark-mode .login-btn {
+  background-color: #5cb85c !important; /* A green to suggest 'go' */
+  color: white !important; /* White text for contrast */
+}
+
+.dark-mode .login-btn:hover {
+  background-color: #4cae4c !important; /* Darker green on hover */
+}
+
+/* Dark Mode: Google Button */
+.dark-mode .google-btn {
+  background-color: #fff !important; /* White background */
+  color: #333 !important; /* Dark text */
+}
+
+.dark-mode .google-btn:hover {
+  background-color: #eee !important; /* Light gray on hover */
+}
+
+/* ... existing CSS ... */
+.dark-mode .welcome-actions .login-btn:hover {
+  background-color: #727171;
+  border-color: #4d4c4c;
+}
+
+.dark-mode .welcome-actions .google-btn {
+  color: #333; /* Or another suitable color */
+  background-color: #eee; /* Dark mode google button background */
+  border-color: #ccc;
+}
+
+.dark-mode .welcome-actions .google-btn:hover {
+  background-color: #ddd;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Dark Mode: Card Background */
+.dark-mode .login-card {
+  background-color: #333 !important; /* or #444, experiment for best contrast */
+  color: #f1f1f1 !important;
+  border: 1px solid #555 !important; /* Optional: Add a border for better definition */
+}
+
+/* Dark Mode: Divider Text */
+.dark-mode .login-divider span {
+  background-color: #333; /* Match card background */
+  color: #999; /* Adjust for better visibility */
+}
+
+/* Dark Mode: Sign In Button */
+.dark-mode .login-btn {
+  background-color: #5cb85c !important; /* A green to suggest 'go' */
+  color: white !important; /* White text for contrast */
+}
+
+.dark-mode .login-btn:hover {
+  background-color: #4cae4c !important; /* Darker green on hover */
+}
+
+/* Dark Mode: Google Button */
+.dark-mode .google-btn {
+  background-color: #fff !important; /* White background */
+  color: #333 !important; /* Dark text */
+}
+
+.dark-mode .google-btn:hover {
+  background-color: #eee !important; /* Light gray on hover */
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Dark Mode: Card Background */
+.dark-mode .login-card,
+.dark-mode .auth-card { /* Add auth-card here */
+  background-color: #333 !important; /* or #444, experiment for best contrast */
+  color: #f1f1f1 !important;
+  border: 1px solid #555 !important; /* Optional: Add a border for better definition */
+}
+
+/* Dark Mode: Divider Text */
+.dark-mode .login-divider span,
+.dark-mode .divider span { /* Add divider span here */
+  background-color: #333; /* Match card background */
+  color: #999; /* Adjust for better visibility */
+}
+
+/* Dark Mode: Sign In Button */
+.dark-mode .login-btn,
+.dark-mode .btn-primary { /* Add btn-primary here */
+  background-color: #5cb85c !important; /* A green to suggest 'go' */
+  color: white !important; /* White text for contrast */
+}
+
+.dark-mode .login-btn:hover,
+.dark-mode .btn-primary:hover { /* Add btn-primary hover here */
+  background-color: #4cae4c !important; /* Darker green on hover */
+}
+
+/* Dark Mode: Google Button */
+.dark-mode .google-btn {
+  background-color: #fff !important; /* White background */
+  color: #333 !important; /* Dark text */
+}
+
+.dark-mode .google-btn:hover {
+  background-color: #eee !important; /* Light gray on hover */
+}
+
+/* Dark Mode: Link Button */
+.dark-mode .btn-link {
+    color: #90caf9 !important;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Dark Mode: Card Background */
+.dark-mode .login-card,
+.dark-mode .auth-card { /* Add auth-card here */
+  background-color: #333 !important; /* or #444, experiment for best contrast */
+  color: #f1f1f1 !important;
+  border: 1px solid #555 !important; /* Optional: Add a border for better definition */
+}
+
+/* Dark Mode: Divider Text */
+.dark-mode .login-divider span,
+.dark-mode .divider span { /* Add divider span here */
+  background-color: #333; /* Match card background */
+  color: #999; /* Adjust for better visibility */
+}
+
+/* Dark Mode: Sign In Button */
+.dark-mode .login-btn,
+.dark-mode .btn-primary { /* Add btn-primary here */
+  background-color: #5cb85c !important; /* A green to suggest 'go' */
+  color: white !important; /* White text for contrast */
+}
+
+.dark-mode .login-btn:hover,
+.dark-mode .btn-primary:hover { /* Add btn-primary hover here */
+  background-color: #4cae4c !important; /* Darker green on hover */
+}
+
+/* Dark Mode: Google Button */
+.dark-mode .google-btn {
+  background-color: #fff !important; /* White background */
+  color: #333 !important; /* Dark text */
+}
+
+.dark-mode .google-btn:hover {
+  background-color: #eee !important; /* Light gray on hover */
+}
+
+/* Dark Mode: Link Button */
+.dark-mode .btn-link {
+    color: #90caf9 !important;
+}
+
+/* ... existing CSS ... *//* ... existing CSS ... */
+
+/* Header Styling */
+.navbar {
+  padding: 0.75rem 1rem;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+
+/* Light Mode: Active Nav Link */
+.navbar-light-mode .nav-link.active {
+  color: black !important; /* Active link is black */
+}
+
+/* Light Mode: Non-Active Nav Links */
+.navbar-light-mode .nav-link {
+  color: #6c757d !important; /* Other links are gray */
+}
+
+/* Dark Mode: Active Nav Link */
+.navbar-dark-mode .nav-link.active {
+  color: white !important; /* Active link is white in dark mode */
+}
+
+/* Dark Mode: Non-Active Nav Links */
+.navbar-dark-mode .nav-link {
+  color: #f8f9fa !important; /* Other links are light gray in dark mode */
+}
+
+/* Ensure Welcome text and Logout button are aligned to the right */
+.navbar-nav.ms-auto {
+    margin-left: auto !important;
+    display: flex;
+    align-items: center;
+}
+
+.nav-welcome {
+    color: #6c757d; /* Default Gray Color */
+    margin-right: 1rem; /* Space between text and button */
+}
+
+/* Button Styling */
+.logout-btn {
+    border-radius: 0.25rem;
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+}
+
+/* ... Dark Mode for the above ... */
+.navbar-dark-mode .nav-welcome {
+    color: #f8f9fa !important; /* Text color in dark mode */
+}
+
+.navbar-dark-mode .logout-btn {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.navbar-dark-mode .logout-btn:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}

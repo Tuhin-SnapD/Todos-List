@@ -115,9 +115,9 @@ function App() {
   return (
     <Router>
       <div className={darkMode ? "dark-mode App d-flex flex-column min-vh-100" : "App d-flex flex-column min-vh-100"}>
-        <Header 
-          title="Todos List" 
-          darkMode={darkMode} 
+        <Header
+          title="FlowForge"
+          darkMode={darkMode}
           setDarkMode={setDarkMode}
           user={user}
           onLogout={handleLogout}
@@ -139,12 +139,12 @@ function App() {
               ) : (
                 <div className="welcome-screen">
                   <h3>Welcome to Todos List</h3>
-                  <p>Organize your tasks and boost your productivity with our modern todo app.</p>
+                      <p>Organize your tasks and boost your productivity with our modern todo app.</p>
                   <div className="welcome-actions">
-                    <a href="/login" className="btn btn-primary">Sign In</a>
-                    <a href="/register" className="btn btn-google">Create Account</a>
+                      <a href="/login" className="login-btn">Sign In</a>
+                      <a href="/register" className="google-btn">Sign up</a>
+                    </div>
                   </div>
-                </div>
               )}
             </Route>
             <Route exact path="/login">
@@ -165,3 +165,4 @@ function App() {
 }
 
 export default App;
+

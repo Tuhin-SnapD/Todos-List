@@ -14,7 +14,7 @@ export const Header = ({
   return (
     <nav
       className={`navbar navbar-expand-lg ${
-        darkMode ? "bg-dark text-white" : "bg-light"
+        darkMode ? "navbar-dark-mode" : "navbar-light-mode"
       }`}
     >
       <div className="container-fluid">
@@ -74,48 +74,17 @@ export const Header = ({
               </Link>
             </li>
           </ul>
-          <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
-            {user ? (
-              <>
-                <li className="nav-item">
-                  <span className="nav-link">Welcome, {user.username}!</span>
-                </li>
-                <li className="nav-item">
-                  <button
-                    className={`btn btn-sm ${
-                      darkMode ? "btn-danger" : "btn-outline-danger"
-                    }`}
-                    onClick={onLogout}
-                  >
-                    Logout
-                  </button>
-                </li>
-              </>
-            ) : (
-              <>
-                <li className="nav-item">
-                  <Link
-                    className={`nav-link${
-                      location.pathname === "/login" ? " active" : ""
-                    }`}
-                    to="/login"
-                  >
-                    Login
-                  </Link>
-                </li>
-                <li className="nav-item">
-                  <Link
-                    className={`nav-link${
-                      location.pathname === "/register" ? " active" : ""
-                    }`}
-                    to="/register"
-                  >
-                    Register
-                  </Link>
-                </li>
-              </>
-            )}
-          </ul>
+          {user && (
+            <div className="d-flex align-items-center">
+              <span className="nav-welcome me-3">Welcome, {user.username}!</span>
+              <button
+                className={`btn logout-btn ${darkMode ? "dark" : "light"}`}
+                onClick={onLogout}
+              >
+                Logout
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </nav>

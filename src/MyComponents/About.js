@@ -7,46 +7,46 @@ export const About = () => {
       <div className="row mt-5">
         <div className="col-md-8">
           <section className="aboutus">
-            <h2 className="aboutus-title">Meet Your Smart Todo Assistant 🧠</h2>
+            <h2 className="aboutus-title">Meet FlowForge — Your AI Productivity Engine ⚡</h2>
             <p className="aboutus-text">
-              This app helps you stay productive without overthinking. It's not just a list — it's a smart system that takes your quick task ideas and turns them into action-ready plans using AI.
+              FlowForge is more than a todo list — it’s an AI-first task structuring system that helps you go from vague intent to execution-ready plans in seconds.
             </p>
 
             <p className="aboutus-text">
-              All you need to do is enter a short <strong>title</strong> (like “Workout plan”) and optionally a <strong>description</strong> (like “focus on cardio & stretching”). Our built-in LLaMA-powered AI will expand that into simple, practical steps you can act on immediately.
+              Just enter a quick <strong>title</strong> (like “Workout plan”) and optionally a <strong>description</strong> (like “focus on cardio & stretching”). Powered by LLaMA via Hugging Face, FlowForge expands your input into clean, multi-step task flows you can act on instantly.
             </p>
 
-            <h5 className="mt-4">🌟 Why You’ll Love It</h5>
+            <h5 className="mt-4">🌟 Why FlowForge Stands Out</h5>
             <ul className="aboutus-text">
-              <li>Type a task idea, get back clear, actionable steps</li>
-              <li>Save time thinking — focus on doing</li>
-              <li>Works beautifully on phones, tablets, and desktops</li>
-              <li>Dark mode for late-night productivity</li>
-              <li>Secure login and full task control</li>
+              <li>Turns your task idea into structured, actionable steps using LLMs</li>
+              <li>Integrated smart notifications for reminders and follow-through</li>
+              <li>Cross-platform: works on web and mobile (React + React Native)</li>
+              <li>Clean, responsive UI with dark mode for late-night productivity</li>
+              <li>Secure auth with JWT, Google OAuth, and Email OTP</li>
             </ul>
 
             <h5 className="mt-4">💡 Real-Life Use Case</h5>
             <p className="aboutus-text">
-              You're planning your day. You enter:
+              You’re prepping for a sync. You enter:
               <br />
               <strong>Title:</strong> "Team meeting prep"
               <br />
               <strong>Description:</strong> "Discuss project milestones and blockers"
             </p>
             <p className="aboutus-text">
-              Instantly, the app suggests clear next steps like:
-              <em> “Review current progress,” “List open issues,” “Draft talking points.”</em><br />
-              No more guesswork. Just instant clarity.
+              FlowForge instantly returns:
+              <em> * Review project timeline and progress * Identify and document current milestones * Discuss and prioritize tasks * Identify blockers and assign owners * Set deadlines for resolving blockers * Establish clear action items and responsibilities * Prepare visual aids and supporting materials</em><br />
+              No friction. Just clarity.
             </p>
 
             <p className="aboutus-text">
-              Whether you're a student, a professional, or just someone trying to keep life organized — this app helps you go from idea → action in seconds.
+              Whether you're a builder, student, or anyone trying to stay organized, FlowForge turns fleeting thoughts into structured execution with real-time AI assistance.
             </p>
 
             <p>
               <a
                 className="aboutus-more"
-                href="hhttps://github.com/Tuhin-SnapD/Todos-List"
+                href="https://github.com/Tuhin-SnapD/Todos-List"
                 target="_blank"
                 rel="noopener noreferrer"
               >
