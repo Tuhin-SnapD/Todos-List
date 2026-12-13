@@ -21,6 +21,7 @@ jobs:
     uses: Tuhin-SnapD/github-maintenance/.github/workflows/reusable-python-ci.yml@main
     with:
       working-directory: backend
+      pre-test-command: "python app.py > /tmp/api.log 2>&1 & sleep 6"
   react:
     name: React CI
     uses: Tuhin-SnapD/github-maintenance/.github/workflows/reusable-react-ci.yml@main
