@@ -1,7 +1,44 @@
-import requests
 import json
+import uuid
+
+import pytest
+import requests
 
 BASE_URL = "http://localhost:5000/api"
+
+
+@pytest.fixture(scope="module")
+def token():
+    """Register a throwaway user once and return a valid access token."""
+    username = f"pytest_{uuid.uuid4().hex[:10]}"
+    email = f"{username}@example.com"
+    otp_resp = requests.post(f"{BASE_URL}/auth/send-otp", json={"email": email})
+    otp = otp_resp.json().get("otp", "123456") if otp_resp.status_code == 200 else "123456"
+    reg = requests.post(
+        f"{BASE_URL}/auth/register",
+        json={"username": username, "email": email, "password": "password123", "otp": otp},
+    )
+    if reg.status_code == 201:
+        return reg.json()["access_token"]
+    login = requests.post(
+        f"{BASE_URL}/auth/login", json={"username": username, "password": "password123"}
+    )
+    assert login.status_code == 200, f"could not get a token: {login.status_code} {login.text}"
+    return login.json()["access_token"]
+
+
+@pytest.fixture(scope="module")
+def todo_id(token):
+    """Create one todo for the update/toggle/delete tests."""
+    resp = requests.post(
+        f"{BASE_URL}/todos",
+        json={"title": "Fixture Todo", "description": "created by pytest fixture"},
+        headers={"Authorization": f"Bearer {token}"},
+    )
+    assert resp.status_code == 201, f"could not create fixture todo: {resp.status_code} {resp.text}"
+    return resp.json()["id"]
+
+
 
 def test_health():
     print("🔍 Testing Health Check...")
