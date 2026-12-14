@@ -4,4 +4,5 @@ Flask-CORS==4.0.0
 Flask-Bcrypt==1.0.1
 Flask-JWT-Extended==4.5.3
 Werkzeug==2.3.7
-requests==2.32.4 
+requests==2.32.4
+huggingface_hub>=0.30
