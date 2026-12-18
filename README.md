@@ -1,5 +1,11 @@
 # Todos List Application
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](backend/requirements.txt)
+[![React](https://img.shields.io/badge/react-18-61DAFB.svg)](package.json)
+
+> **Status:** a full-stack demo. Natural-language task parsing runs on Llama 3.3 70B through the Hugging Face Inference API (bring your own token), auth uses JWT with email OTP, and the React front end talks to a Flask API. There is no automated test suite; `backend/test_api.py` is a manual script.
+
 A full-stack todo list application with user authentication, built with React frontend and Flask backend.
 
 ## Features
